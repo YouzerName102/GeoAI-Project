@@ -1,0 +1,23 @@
+[project]
+name = "geoai-cnn-training"
+version = "0.1.0"
+authors = [
+    { name = "YouzerName102", email = "ystm256@proton.me" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "earthengine-api>=1.7.51",
+    "geemap>=0.38.9",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.4",
+    "requests>=2.34.2",
+    "retry>=0.9.2",
+    "scikit-learn>=1.9.1",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]
+
+[project.scripts]
+geoai-cnn-training = "geoai_cnn_training:main"
+

@@ -1,0 +1,47 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="PyPackageRequirementsInspection" enabled="false" level="WARNING" enabled_by_default="false">
+      <option name="ignoredPackages">
+        <list>
+          <option value="absl-py" />
+          <option value="evaluate" />
+          <option value="jieba" />
+          <option value="langchain" />
+          <option value="llama-index" />
+          <option value="llama-index-core" />
+          <option value="llama-index-readers-file" />
+          <option value="llama-index-retrievers-bm25" />
+          <option value="rank-bm25" />
+          <option value="loguru" />
+          <option value="nltk" />
+          <option value="numpy" />
+          <option value="openai" />
+          <option value="Pillow" />
+          <option value="pydantic" />
+          <option value="qwen_vl_utils" />
+          <option value="regex" />
+          <option value="rouge_score" />
+          <option value="sentence_transformers" />
+          <option value="six" />
+          <option value="text2vec" />
+          <option value="torch" />
+          <option value="torchvision" />
+          <option value="tqdm" />
+          <option value="transformers" />
+          <option value="FlagEmbedding" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyPep8NamingInspection" enabled="true" level="WEAK WARNING" enabled_by_default="true">
+      <option name="ignoredErrors">
+        <list>
+          <option value="N806" />
+          <option value="N803" />
+          <option value="N802" />
+        </list>
+      </option>
+    </inspection_tool>
+    <inspection_tool class="PyShadowingNamesInspection" enabled="false" level="WEAK WARNING" enabled_by_default="false" />
+  </profile>
+</component>
